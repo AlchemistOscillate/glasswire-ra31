@@ -1,4 +1,4 @@
-# 
+# automatic Kaspersky Total Security لجهاز الكمبيوتر منفذ هو أفضل Kaspersky Total Security لجهاز الكمبيوتر منفذ مع مضاد التجسس و التحكم الأبوي. آمن، موثوق، ومُحَسّن لأقصى أداء.
 
 
 
